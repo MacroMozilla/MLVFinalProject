@@ -1,0 +1,14 @@
+# config.toml
+[paths]
+data_bvinfos_jsonl = ["_data", "bvinfos.jsonl"]
+data_bvinfos_ex_jsonl = ["_data", "bvinfos.ex.jsonl"]
+data_mid2datehour2fans_pkl = ["_data", "mid2datehour2fans.pkl"]
+data_xname2vs_pkl = ["_data", "xname2vs.pkl"]
+data_model_pkl = ["_data", "model.pkl"]
+data_shap_values_pkl = ["_data", "shap_values.pkl"]
+data_importances_pkl = ["_data", "importances.pkl"]
+data_explainer_pkl = ["_data", "explainer.pkl"]
+
+data = ["_data"]
+
+plot = ["_plot"]
